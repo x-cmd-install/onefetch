@@ -33,27 +33,27 @@ Total: **10,344** lines of code across **87** files in the top 5 languages.
 ## Release
 
 - **Latest**: `3.3.0` (2026-11-21)
-- **Last commit**: 2026-11-26
+- **Last commit**: 2026-11-28
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 12,092 · **Forks**: 338 · **Open issues**: 358 · **Contributors**: 159
+- **Stars**: 12,094 · **Forks**: 338 · **Open issues**: 358 · **Contributors**: 159
 
 ## Totals (cumulative)
 
-- **Releases**: 62 · **Merged PRs**: 1168 · **Open PRs**: 24 · **Closed issues**: 318 · **Open issues**: 40 · **Commits**: 3062
+- **Releases**: 62 · **Merged PRs**: 1170 · **Open PRs**: 22 · **Closed issues**: 319 · **Open issues**: 39 · **Commits**: 3064
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 2 | 14 | 6 | 1 | 3 | 41 |
-| last60d | 2026-09-29 | 4 | 47 | 10 | 1 | 3 | 79 |
-| 90d | 2026-08-30 | 6 | 63 | 11 | 2 | 3 | 104 |
-| last180d | 2026-06-01 | 6 | 115 | 13 | 7 | 7 | 170 |
-| 360d | 2025-12-03 | 10 | 177 | 17 | 13 | 12 | 303 |
-| last720d | 2024-12-08 | 14 | 275 | 19 | 21 | 19 | 517 |
+| 30d | 2026-10-30 | 2 | 16 | 4 | 2 | 2 | 35 |
+| last60d | 2026-09-30 | 4 | 49 | 7 | 2 | 2 | 70 |
+| 90d | 2026-08-31 | 4 | 65 | 9 | 3 | 2 | 100 |
+| last180d | 2026-06-02 | 6 | 117 | 11 | 8 | 6 | 171 |
+| 360d | 2025-12-04 | 10 | 179 | 15 | 14 | 11 | 287 |
+| last720d | 2024-12-09 | 14 | 276 | 17 | 22 | 18 | 519 |
 
 ## Release assets
 
@@ -67,12 +67,12 @@ Total: **10,344** lines of code across **87** files in the top 5 languages.
 
 ## Distribution status
 
-Reported by **136** distros on [repology.org](https://repology.org/project/onefetch). **19** are ✅ on the latest upstream release, **107** are ⚠️ on an older version.
+Reported by **136** distros on [repology.org](https://repology.org/project/onefetch). **20** are ✅ on the latest upstream release, **106** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
 | Arch | `3.3.0` | ✅ latest |
-| Homebrew | `3.3.0` | ✅ latest |
+| Homebrew | `HEAD` | 🔄 rolling |
 | Fedora rawhide | `3.2.0` | ⚠️ outdated |
 | Nix unstable | `3.2.0` | ⚠️ outdated |
 | Void | `2.26.1` | ⚠️ outdated |
@@ -88,4 +88,4 @@ Install metadata for onefetch lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T07:48:58Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:21:29Z._
