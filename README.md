@@ -24,6 +24,16 @@ Total: **10,344** lines of code across **87** files in the top 5 languages.
 | Sh | 203 | 5 | 42 | 9 |
 | Tera | 147 | 1 | 16 | 1 |
 
+## OpenSSF Scorecard
+
+Overall score: **4 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (0/10) — Found 2/22 approved changesets -- score normalized to 0
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+
 ## Source
 
 - **Upstream**: <https://github.com/o2sh/onefetch>
@@ -33,27 +43,27 @@ Total: **10,344** lines of code across **87** files in the top 5 languages.
 ## Release
 
 - **Latest**: `3.3.0` (2026-11-21)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-11-29
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 12,094 · **Forks**: 338 · **Open issues**: 358 · **Contributors**: 159
+- **Stars**: 12,093 · **Forks**: 337 · **Open issues**: 358 · **Contributors**: 159
 
 ## Totals (cumulative)
 
-- **Releases**: 62 · **Merged PRs**: 1170 · **Open PRs**: 22 · **Closed issues**: 319 · **Open issues**: 39 · **Commits**: 3064
+- **Releases**: 62 · **Merged PRs**: 1170 · **Open PRs**: 24 · **Closed issues**: 319 · **Open issues**: 39 · **Commits**: 3065
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 2 | 16 | 4 | 2 | 2 | 35 |
-| last60d | 2026-09-30 | 4 | 49 | 7 | 2 | 2 | 70 |
-| 90d | 2026-08-31 | 4 | 65 | 9 | 3 | 2 | 100 |
-| last180d | 2026-06-02 | 6 | 117 | 11 | 8 | 6 | 171 |
-| 360d | 2025-12-04 | 10 | 179 | 15 | 14 | 11 | 287 |
-| last720d | 2024-12-09 | 14 | 276 | 17 | 22 | 18 | 519 |
+| 30d | 2026-10-31 | 2 | 16 | 6 | 2 | 2 | 0 |
+| last60d | 2026-10-01 | 4 | 49 | 9 | 2 | 2 | 0 |
+| 90d | 2026-09-01 | 4 | 63 | 11 | 3 | 2 | 0 |
+| last180d | 2026-06-03 | 6 | 116 | 13 | 8 | 6 | 0 |
+| 360d | 2025-12-05 | 10 | 179 | 17 | 14 | 11 | 0 |
+| last720d | 2024-12-10 | 14 | 276 | 19 | 22 | 18 | 520 |
 
 ## Release assets
 
@@ -88,4 +98,4 @@ Install metadata for onefetch lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:21:29Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:10:39Z._
