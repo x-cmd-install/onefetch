@@ -48,22 +48,22 @@ x install onefetch
 
 ## 流行度
 
-- **Star**: 12,093 · **Fork**: 337 · **开放 issue**: 358 · **贡献者**: 159
+- **Star**: 12,091 · **Fork**: 338 · **开放 issue**: 358 · **贡献者**: 159
 
 ## 累计统计
 
-- **发布数**: 62 · **已合并 PR**: 1170 · **开放 PR**: 24 · **已关闭 issue**: 319 · **开放 issue**: 39 · **提交数**: 3065
+- **发布数**: 62 · **已合并 PR**: 1170 · **开放 PR**: 25 · **已关闭 issue**: 319 · **开放 issue**: 39 · **提交数**: 3065
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 2 | 16 | 6 | 2 | 2 | 0 |
-| last60d | 2026-10-01 | 4 | 49 | 9 | 2 | 2 | 0 |
-| 90d | 2026-09-01 | 4 | 63 | 11 | 3 | 2 | 0 |
-| last180d | 2026-06-03 | 6 | 116 | 13 | 8 | 6 | 0 |
-| 360d | 2025-12-05 | 10 | 179 | 17 | 14 | 11 | 0 |
-| last720d | 2024-12-10 | 14 | 276 | 19 | 22 | 18 | 520 |
+| 30d | 2026-11-01 | 1 | 16 | 7 | 2 | 2 | 36 |
+| last60d | 2026-10-02 | 4 | 49 | 10 | 2 | 2 | 71 |
+| 90d | 2026-09-02 | 4 | 63 | 12 | 3 | 2 | 101 |
+| last180d | 2026-06-04 | 6 | 116 | 14 | 8 | 6 | 172 |
+| 360d | 2025-12-06 | 10 | 178 | 18 | 14 | 11 | 288 |
+| last720d | 2024-12-11 | 14 | 276 | 20 | 22 | 18 | 520 |
 
 ## Release 资产
 
@@ -77,17 +77,17 @@ x install onefetch
 
 ## 发行版状态
 
-在 [repology.org](https://repology.org/project/onefetch) 上共有 **136** 个发行版报告此项目。**20** 个 ✅ 已是最新上游版本，**106** 个 ⚠️ 使用旧版本。
+在 [repology.org](https://repology.org/project/onefetch) 上共有 **125** 个发行版报告此项目。**21** 个 ✅ 已是最新上游版本，**97** 个 ⚠️ 使用旧版本。
 
 | 发行版 | 版本 | 状态 |
 |--------|------|------|
 | Arch | `3.3.0` | ✅ latest |
-| Homebrew | `HEAD` | 🔄 rolling |
+| Homebrew | `3.3.0` | ✅ latest |
 | Fedora rawhide | `3.2.0` | ⚠️ outdated |
 | Nix unstable | `3.2.0` | ⚠️ outdated |
 | Void | `2.26.1` | ⚠️ outdated |
 | Alpine edge | `3.3.0` | ✅ latest |
-| openSUSE Tumbleweed | `3.2.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `3.3.0` | ✅ latest |
 
 ## 改进这些数据
 
@@ -98,4 +98,4 @@ onefetch 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T08:10:40Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T16:25:12Z._

@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,093 · **Forks**: 337 · **Open issues**: 358 · **Contributors**: 159
+- **Stars**: 12,091 · **Forks**: 338 · **Open issues**: 358 · **Contributors**: 159
 
 ## Totals (cumulative)
 
-- **Releases**: 62 · **Merged PRs**: 1170 · **Open PRs**: 24 · **Closed issues**: 319 · **Open issues**: 39 · **Commits**: 3065
+- **Releases**: 62 · **Merged PRs**: 1170 · **Open PRs**: 25 · **Closed issues**: 319 · **Open issues**: 39 · **Commits**: 3065
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 2 | 16 | 6 | 2 | 2 | 0 |
-| last60d | 2026-10-01 | 4 | 49 | 9 | 2 | 2 | 0 |
-| 90d | 2026-09-01 | 4 | 63 | 11 | 3 | 2 | 0 |
-| last180d | 2026-06-03 | 6 | 116 | 13 | 8 | 6 | 0 |
-| 360d | 2025-12-05 | 10 | 179 | 17 | 14 | 11 | 0 |
-| last720d | 2024-12-10 | 14 | 276 | 19 | 22 | 18 | 520 |
+| 30d | 2026-11-01 | 1 | 16 | 7 | 2 | 2 | 36 |
+| last60d | 2026-10-02 | 4 | 49 | 10 | 2 | 2 | 71 |
+| 90d | 2026-09-02 | 4 | 63 | 12 | 3 | 2 | 101 |
+| last180d | 2026-06-04 | 6 | 116 | 14 | 8 | 6 | 172 |
+| 360d | 2025-12-06 | 10 | 178 | 18 | 14 | 11 | 288 |
+| last720d | 2024-12-11 | 14 | 276 | 20 | 22 | 18 | 520 |
 
 ## Release assets
 
@@ -77,17 +77,17 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **136** distros on [repology.org](https://repology.org/project/onefetch). **20** are ✅ on the latest upstream release, **106** are ⚠️ on an older version.
+Reported by **125** distros on [repology.org](https://repology.org/project/onefetch). **21** are ✅ on the latest upstream release, **97** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
 | Arch | `3.3.0` | ✅ latest |
-| Homebrew | `HEAD` | 🔄 rolling |
+| Homebrew | `3.3.0` | ✅ latest |
 | Fedora rawhide | `3.2.0` | ⚠️ outdated |
 | Nix unstable | `3.2.0` | ⚠️ outdated |
 | Void | `2.26.1` | ⚠️ outdated |
 | Alpine edge | `3.3.0` | ✅ latest |
-| openSUSE Tumbleweed | `3.2.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `3.3.0` | ✅ latest |
 
 ## Improve this data
 
@@ -98,4 +98,4 @@ Install metadata for onefetch lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:10:39Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:25:12Z._
