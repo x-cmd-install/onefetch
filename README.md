@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,091 · **Forks**: 338 · **Open issues**: 358 · **Contributors**: 159
+- **Stars**: 12,094 · **Forks**: 338 · **Open issues**: 358 · **Contributors**: 159
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 16 | 7 | 2 | 2 | 36 |
-| last60d | 2026-10-02 | 4 | 49 | 10 | 2 | 2 | 71 |
-| 90d | 2026-09-02 | 4 | 63 | 12 | 3 | 2 | 101 |
-| last180d | 2026-06-04 | 6 | 116 | 14 | 8 | 6 | 172 |
-| 360d | 2025-12-06 | 10 | 178 | 18 | 14 | 11 | 288 |
-| last720d | 2024-12-11 | 14 | 276 | 20 | 22 | 18 | 520 |
+| 30d | 2026-11-02 | 1 | 15 | 7 | 2 | 2 | 36 |
+| last60d | 2026-10-03 | 4 | 44 | 10 | 2 | 2 | 71 |
+| 90d | 2026-09-03 | 4 | 63 | 12 | 3 | 2 | 101 |
+| last180d | 2026-06-05 | 6 | 116 | 14 | 8 | 6 | 172 |
+| 360d | 2025-12-07 | 10 | 178 | 18 | 14 | 11 | 288 |
+| last720d | 2024-12-12 | 14 | 276 | 20 | 22 | 18 | 520 |
 
 ## Release assets
 
@@ -77,13 +77,13 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **125** distros on [repology.org](https://repology.org/project/onefetch). **21** are ✅ on the latest upstream release, **97** are ⚠️ on an older version.
+Reported by **124** distros on [repology.org](https://repology.org/project/onefetch). **22** are ✅ on the latest upstream release, **95** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
 | Arch | `3.3.0` | ✅ latest |
 | Homebrew | `3.3.0` | ✅ latest |
-| Fedora rawhide | `3.2.0` | ⚠️ outdated |
+| Fedora rawhide | `3.3.0` | ✅ latest |
 | Nix unstable | `3.2.0` | ⚠️ outdated |
 | Void | `2.26.1` | ⚠️ outdated |
 | Alpine edge | `3.3.0` | ✅ latest |
@@ -98,4 +98,4 @@ Install metadata for onefetch lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T16:25:12Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T21:48:15Z._
