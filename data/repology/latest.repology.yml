@@ -1,41 +1,3 @@
-- repo: arch
-  subrepo: extra
-  srcname: onefetch
-  binname: onefetch
-  visiblename: onefetch
-  version: 3.3.0
-  origversion: 3.3.0-1
-  status: newest
-  summary: Git repository summary on your terminal
-  licenses:
-    - MIT
-- repo: opensuse_leap_15_5
-  subrepo: main/oss
-  srcname: onefetch
-  visiblename: onefetch
-  version: 2.15.1~0
-  origversion: 2.15.1~0-bp155.1.7
-  status: outdated
-  summary: Git repository summary on your terminal
-  licenses:
-    - GPL-2.0-only AND MIT
-  categories:
-    - System/X11/Terminals
-- repo: gnuguix
-  srcname: onefetch
-  binname: onefetch
-  visiblename: onefetch
-  version: 2.27.1
-  origversion: null
-  status: outdated
-  summary: Command-line Git information tool
-- repo: homebrew
-  srcname: onefetch
-  visiblename: onefetch
-  version: 3.3.0
-  origversion: null
-  status: newest
-  summary: Command-line Git information tool
 - repo: alpine_3_18
   subrepo: community
   srcname: onefetch
@@ -600,6 +562,17 @@
     - fallback-mnt-aosc@repology
   categories:
     - utils
+- repo: arch
+  subrepo: extra
+  srcname: onefetch
+  binname: onefetch
+  visiblename: onefetch
+  version: 3.3.0
+  origversion: 3.3.0-1
+  status: newest
+  summary: Git repository summary on your terminal
+  licenses:
+    - MIT
 - repo: aur
   srcname: onefetch-git
   binname: onefetch-git
@@ -812,6 +785,22 @@
   categories:
     - Unspecified
 - repo: fedora_43
+  subrepo: updates
+  srcname: rust-onefetch
+  binnames:
+    - onefetch
+    - rust-onefetch-debuginfo
+    - rust-onefetch-debugsource
+  visiblename: rust-onefetch
+  version: 2.28.1
+  origversion: 2.28.1-6.fc43
+  status: outdated
+  summary: Command-line Git information tool
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: fedora_43
   subrepo: release
   srcname: rust-onefetch
   binnames:
@@ -825,22 +814,6 @@
   version: 2.25.0
   origversion: 2.25.0-4.fc43
   status: legacy
-  summary: Command-line Git information tool
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: fedora_43
-  subrepo: updates
-  srcname: rust-onefetch
-  binnames:
-    - onefetch
-    - rust-onefetch-debuginfo
-    - rust-onefetch-debugsource
-  visiblename: rust-onefetch
-  version: 2.28.1
-  origversion: 2.28.1-6.fc43
-  status: outdated
   summary: Command-line Git information tool
   licenses:
     - MIT
@@ -879,22 +852,6 @@
   categories:
     - Unspecified
 - repo: fedora_45
-  subrepo: release
-  srcname: rust-onefetch
-  binnames:
-    - onefetch
-    - rust-onefetch-debuginfo
-    - rust-onefetch-debugsource
-  visiblename: rust-onefetch
-  version: 2.28.1
-  origversion: 2.28.1-3.fc45
-  status: outdated
-  summary: Command-line Git information tool
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: fedora_45
   subrepo: updates
   srcname: rust-onefetch
   binnames:
@@ -910,6 +867,22 @@
     - MIT
   categories:
     - Unspecified
+- repo: fedora_45
+  subrepo: release
+  srcname: rust-onefetch
+  binnames:
+    - onefetch
+    - rust-onefetch-debuginfo
+    - rust-onefetch-debugsource
+  visiblename: rust-onefetch
+  version: 2.28.1
+  origversion: 2.28.1-3.fc45
+  status: outdated
+  summary: Command-line Git information tool
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
 - repo: fedora_rawhide
   subrepo: development
   srcname: rust-onefetch
@@ -918,9 +891,9 @@
     - rust-onefetch-debuginfo
     - rust-onefetch-debugsource
   visiblename: rust-onefetch
-  version: 3.2.0
-  origversion: 3.2.0-6.fc46
-  status: outdated
+  version: 3.3.0
+  origversion: 3.3.0-1.fc46
+  status: newest
   summary: Command-line Git information tool
   licenses:
     - MIT
@@ -958,6 +931,21 @@
     - ZLIB
   categories:
     - app-misc
+- repo: gnuguix
+  srcname: onefetch
+  binname: onefetch
+  visiblename: onefetch
+  version: 2.27.1
+  origversion: null
+  status: outdated
+  summary: Command-line Git information tool
+- repo: homebrew
+  srcname: onefetch
+  visiblename: onefetch
+  version: 3.3.0
+  origversion: null
+  status: newest
+  summary: Command-line Git information tool
 - repo: homebrew
   srcname: onefetch
   visiblename: onefetch
@@ -1155,12 +1143,12 @@
     - me@kloenk.dev
   licenses:
     - MIT
-- repo: opensuse_leap_15_6
-  subrepo: updates/backports
+- repo: opensuse_leap_15_5
+  subrepo: main/oss
   srcname: onefetch
   visiblename: onefetch
-  version: 2.25.0
-  origversion: 2.25.0-bp156.2.3.1
+  version: 2.15.1~0
+  origversion: 2.15.1~0-bp155.1.7
   status: outdated
   summary: Git repository summary on your terminal
   licenses:
@@ -1174,6 +1162,18 @@
   version: 2.18.1~0
   origversion: 2.18.1~0-bp156.1.11
   status: legacy
+  summary: Git repository summary on your terminal
+  licenses:
+    - GPL-2.0-only AND MIT
+  categories:
+    - System/X11/Terminals
+- repo: opensuse_leap_15_6
+  subrepo: updates/backports
+  srcname: onefetch
+  visiblename: onefetch
+  version: 2.25.0
+  origversion: 2.25.0-bp156.2.3.1
+  status: outdated
   summary: Git repository summary on your terminal
   licenses:
     - GPL-2.0-only AND MIT
@@ -1203,17 +1203,6 @@
   origversion: 2.27.1-1
   status: outdated
   summary: Git repository summary on your terminal
-- repo: parabola
-  subrepo: extra
-  srcname: onefetch
-  binname: onefetch
-  visiblename: onefetch
-  version: 3.2.0
-  origversion: 3.2.0-1
-  status: outdated
-  summary: Git repository summary on your terminal
-  licenses:
-    - MIT
 - repo: pkgsrc_2026_2
   srcname: sysutils/onefetch
   binname: onefetch
