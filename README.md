@@ -14,11 +14,11 @@ x install onefetch
 
 ## Code insight
 
-Total: **10,340** lines of code across **86** files in the top 5 languages.
+Total: **10,343** lines of code across **86** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 6,025 | 60 | 732 | 73 |
+| Rust | 6,029 | 60 | 732 | 73 |
 | Yaml | 3,531 | 0 | 7 | 2 |
 | Svg | 206 | 0 | 0 | 1 |
 | Sh | 203 | 5 | 42 | 9 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,097 · **Forks**: 341 · **Open issues**: 358 · **Contributors**: 160
+- **Stars**: 12,096 · **Forks**: 342 · **Open issues**: 358 · **Contributors**: 160
 
 ## Totals (cumulative)
 
-- **Releases**: 62 · **Merged PRs**: 1180 · **Open PRs**: 23 · **Closed issues**: 320 · **Open issues**: 38 · **Commits**: 3077
+- **Releases**: 62 · **Merged PRs**: 1181 · **Open PRs**: 26 · **Closed issues**: 320 · **Open issues**: 38 · **Commits**: 3080
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 25 | 5 | 2 | 2 | 48 |
-| last60d | 2026-10-07 | 3 | 53 | 7 | 2 | 2 | 78 |
-| 90d | 2026-09-07 | 4 | 71 | 10 | 2 | 2 | 110 |
-| last180d | 2026-06-09 | 6 | 125 | 12 | 8 | 6 | 182 |
-| 360d | 2025-12-11 | 10 | 187 | 16 | 14 | 11 | 299 |
-| last720d | 2024-12-16 | 14 | 284 | 18 | 21 | 18 | 532 |
+| 30d | 2026-11-08 | 1 | 25 | 8 | 2 | 2 | 51 |
+| last60d | 2026-10-09 | 3 | 53 | 10 | 2 | 2 | 81 |
+| 90d | 2026-09-09 | 4 | 72 | 13 | 2 | 2 | 113 |
+| last180d | 2026-06-11 | 6 | 126 | 15 | 8 | 5 | 185 |
+| 360d | 2025-12-13 | 10 | 188 | 19 | 14 | 11 | 302 |
+| last720d | 2024-12-18 | 14 | 285 | 21 | 21 | 17 | 535 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for onefetch lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:41:46Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:01:28Z._
