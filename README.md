@@ -14,12 +14,12 @@ x install onefetch
 
 ## Code insight
 
-Total: **10,371** lines of code across **86** files in the top 5 languages.
+Total: **10,370** lines of code across **86** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Rust | 6,056 | 61 | 734 | 73 |
-| Yaml | 3,531 | 0 | 7 | 2 |
+| Yaml | 3,530 | 0 | 7 | 2 |
 | Svg | 206 | 0 | 0 | 1 |
 | Sh | 203 | 5 | 42 | 9 |
 | Tera | 147 | 1 | 16 | 1 |
@@ -42,38 +42,38 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `3.3.0` (2026-11-21)
-- **Last commit**: 2026-12-11
+- **Latest**: `3.4.0` (2026-12-12)
+- **Last commit**: 2026-12-13
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 12,106 · **Forks**: 343 · **Open issues**: 359 · **Contributors**: 163
+- **Stars**: 12,105 · **Forks**: 343 · **Open issues**: 359 · **Contributors**: 163
 
 ## Totals (cumulative)
 
-- **Releases**: 62 · **Merged PRs**: 1187 · **Open PRs**: 23 · **Closed issues**: 320 · **Open issues**: 39 · **Commits**: 3090
+- **Releases**: 63 · **Merged PRs**: 1193 · **Open PRs**: 22 · **Closed issues**: 320 · **Open issues**: 39 · **Commits**: 3100
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 1 | 30 | 5 | 2 | 2 | 61 |
-| last60d | 2026-10-13 | 3 | 55 | 7 | 2 | 3 | 91 |
-| 90d | 2026-09-13 | 4 | 78 | 9 | 2 | 3 | 123 |
-| last180d | 2026-06-15 | 6 | 131 | 12 | 8 | 5 | 195 |
-| 360d | 2025-12-17 | 10 | 194 | 16 | 14 | 12 | 312 |
-| last720d | 2024-12-22 | 14 | 289 | 18 | 21 | 18 | 543 |
+| 30d | 2026-11-13 | 2 | 36 | 4 | 2 | 2 | 55 |
+| last60d | 2026-10-14 | 4 | 59 | 6 | 2 | 3 | 84 |
+| 90d | 2026-09-14 | 5 | 82 | 8 | 2 | 3 | 122 |
+| last180d | 2026-06-16 | 7 | 137 | 11 | 8 | 5 | 199 |
+| 360d | 2025-12-18 | 11 | 200 | 15 | 14 | 12 | 312 |
+| last720d | 2024-12-23 | 15 | 288 | 17 | 21 | 18 | 548 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [onefetch-linux.tar.gz](https://github.com/o2sh/onefetch/releases/download/3.3.0/onefetch-linux.tar.gz) | 5.7 MiB | `native/unknown` |
-| [onefetch-mac.tar.gz](https://github.com/o2sh/onefetch/releases/download/3.3.0/onefetch-mac.tar.gz) | 5.2 MiB | `native/unknown` |
-| [onefetch-setup.exe](https://github.com/o2sh/onefetch/releases/download/3.3.0/onefetch-setup.exe) | 6.3 MiB | `other` |
-| [onefetch-win.tar.gz](https://github.com/o2sh/onefetch/releases/download/3.3.0/onefetch-win.tar.gz) | 5.6 MiB | `native/unknown` |
-| [onefetch_amd64.deb](https://github.com/o2sh/onefetch/releases/download/3.3.0/onefetch_amd64.deb) | 4.5 MiB | `runtime/deb/amd64` |
+| [onefetch-linux.tar.gz](https://github.com/o2sh/onefetch/releases/download/3.4.0/onefetch-linux.tar.gz) | 5.8 MiB | `native/unknown` |
+| [onefetch-mac.tar.gz](https://github.com/o2sh/onefetch/releases/download/3.4.0/onefetch-mac.tar.gz) | 5.3 MiB | `native/unknown` |
+| [onefetch-setup.exe](https://github.com/o2sh/onefetch/releases/download/3.4.0/onefetch-setup.exe) | 6.4 MiB | `other` |
+| [onefetch-win.tar.gz](https://github.com/o2sh/onefetch/releases/download/3.4.0/onefetch-win.tar.gz) | 5.8 MiB | `native/unknown` |
+| [onefetch_amd64.deb](https://github.com/o2sh/onefetch/releases/download/3.4.0/onefetch_amd64.deb) | 4.6 MiB | `runtime/deb/amd64` |
 
 ## Improve this data
 
@@ -84,4 +84,4 @@ Install metadata for onefetch lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:20:15Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:28:52Z._
