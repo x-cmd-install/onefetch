@@ -14,11 +14,11 @@ x install onefetch
 
 ## Code insight
 
-Total: **10,693** lines of code across **89** files in the top 5 languages.
+Total: **10,695** lines of code across **89** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 6,270 | 64 | 760 | 75 |
+| Rust | 6,272 | 64 | 761 | 75 |
 | Yaml | 3,613 | 0 | 7 | 2 |
 | Sh | 228 | 6 | 50 | 10 |
 | Svg | 206 | 0 | 0 | 1 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `3.5.0` (2026-12-19)
-- **Last commit**: 2026-12-20
+- **Last commit**: 2026-12-21
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 12,115 · **Forks**: 351 · **Open issues**: 361 · **Contributors**: 167
+- **Stars**: 12,118 · **Forks**: 352 · **Open issues**: 361 · **Contributors**: 167
 
 ## Totals (cumulative)
 
-- **Releases**: 64 · **Merged PRs**: 1210 · **Open PRs**: 29 · **Closed issues**: 323 · **Open issues**: 38 · **Commits**: 3136
+- **Releases**: 64 · **Merged PRs**: 1211 · **Open PRs**: 29 · **Closed issues**: 323 · **Open issues**: 38 · **Commits**: 3137
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 3 | 41 | 11 | 2 | 1 | 73 |
-| last60d | 2026-10-22 | 4 | 65 | 13 | 4 | 3 | 116 |
-| 90d | 2026-09-22 | 6 | 91 | 15 | 4 | 3 | 156 |
-| last180d | 2026-06-24 | 8 | 149 | 18 | 10 | 5 | 230 |
-| 360d | 2025-12-26 | 10 | 214 | 22 | 15 | 12 | 342 |
-| last720d | 2024-12-31 | 16 | 303 | 23 | 23 | 18 | 545 |
+| 30d | 2026-11-22 | 2 | 41 | 11 | 2 | 1 | 74 |
+| last60d | 2026-10-23 | 4 | 66 | 13 | 4 | 3 | 117 |
+| 90d | 2026-09-23 | 6 | 92 | 15 | 4 | 3 | 157 |
+| last180d | 2026-06-25 | 8 | 150 | 18 | 10 | 5 | 231 |
+| 360d | 2025-12-27 | 10 | 215 | 22 | 15 | 12 | 343 |
+| last720d | 2025-01-01 | 16 | 304 | 23 | 23 | 18 | 546 |
 
 ## Release assets
 
@@ -75,22 +75,6 @@ Lowest-scoring checks:
 | [onefetch-win.tar.gz](https://github.com/o2sh/onefetch/releases/download/3.5.0/onefetch-win.tar.gz) | 5.9 MiB | `native/unknown` |
 | [onefetch_amd64.deb](https://github.com/o2sh/onefetch/releases/download/3.5.0/onefetch_amd64.deb) | 4.6 MiB | `runtime/deb/amd64` |
 
-## Distribution status
-
-Reported by **136** distros on [repology.org](https://repology.org/project/onefetch). **4** are ✅ on the latest upstream release, **125** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `3.0.0` | ⚠️ outdated |
-| Debian 14 | `3.0.0` | ⚠️ outdated |
-| Arch | `3.4.0` | ⚠️ outdated |
-| Homebrew | `3.5.0` | ✅ latest |
-| Fedora rawhide | `3.4.0` | ⚠️ outdated |
-| Nix unstable | `3.2.0` | ⚠️ outdated |
-| Void | `2.26.1` | ⚠️ outdated |
-| Alpine edge | `3.3.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `3.4.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for onefetch lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `onefetch` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -100,4 +84,4 @@ Install metadata for onefetch lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:27:59Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:43:35Z._

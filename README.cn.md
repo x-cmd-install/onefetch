@@ -14,11 +14,11 @@ x install onefetch
 
 ## 代码洞察
 
-合计: **10,693** 行代码（覆盖前 5 种语言、共 **89** 个文件）。
+合计: **10,695** 行代码（覆盖前 5 种语言、共 **89** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 6,270 | 64 | 760 | 75 |
+| Rust | 6,272 | 64 | 761 | 75 |
 | Yaml | 3,613 | 0 | 7 | 2 |
 | Sh | 228 | 6 | 50 | 10 |
 | Svg | 206 | 0 | 0 | 1 |
@@ -43,27 +43,27 @@ x install onefetch
 ## 发布
 
 - **最新版本**: `3.5.0` (2026-12-19)
-- **最近提交**: 2026-12-20
+- **最近提交**: 2026-12-21
 - **Release 含资产**: 5 个
 
 ## 流行度
 
-- **Star**: 12,115 · **Fork**: 351 · **开放 issue**: 361 · **贡献者**: 167
+- **Star**: 12,118 · **Fork**: 352 · **开放 issue**: 361 · **贡献者**: 167
 
 ## 累计统计
 
-- **发布数**: 64 · **已合并 PR**: 1210 · **开放 PR**: 29 · **已关闭 issue**: 323 · **开放 issue**: 38 · **提交数**: 3136
+- **发布数**: 64 · **已合并 PR**: 1211 · **开放 PR**: 29 · **已关闭 issue**: 323 · **开放 issue**: 38 · **提交数**: 3137
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 3 | 41 | 11 | 2 | 1 | 73 |
-| last60d | 2026-10-22 | 4 | 65 | 13 | 4 | 3 | 116 |
-| 90d | 2026-09-22 | 6 | 91 | 15 | 4 | 3 | 156 |
-| last180d | 2026-06-24 | 8 | 149 | 18 | 10 | 5 | 230 |
-| 360d | 2025-12-26 | 10 | 214 | 22 | 15 | 12 | 342 |
-| last720d | 2024-12-31 | 16 | 303 | 23 | 23 | 18 | 545 |
+| 30d | 2026-11-22 | 2 | 41 | 11 | 2 | 1 | 74 |
+| last60d | 2026-10-23 | 4 | 66 | 13 | 4 | 3 | 117 |
+| 90d | 2026-09-23 | 6 | 92 | 15 | 4 | 3 | 157 |
+| last180d | 2026-06-25 | 8 | 150 | 18 | 10 | 5 | 231 |
+| 360d | 2025-12-27 | 10 | 215 | 22 | 15 | 12 | 343 |
+| last720d | 2025-01-01 | 16 | 304 | 23 | 23 | 18 | 546 |
 
 ## Release 资产
 
@@ -75,22 +75,6 @@ x install onefetch
 | [onefetch-win.tar.gz](https://github.com/o2sh/onefetch/releases/download/3.5.0/onefetch-win.tar.gz) | 5.9 MiB | `native/unknown` |
 | [onefetch_amd64.deb](https://github.com/o2sh/onefetch/releases/download/3.5.0/onefetch_amd64.deb) | 4.6 MiB | `runtime/deb/amd64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/onefetch) 上共有 **136** 个发行版报告此项目。**4** 个 ✅ 已是最新上游版本，**125** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `3.0.0` | ⚠️ outdated |
-| Debian 14 | `3.0.0` | ⚠️ outdated |
-| Arch | `3.4.0` | ⚠️ outdated |
-| Homebrew | `3.5.0` | ✅ latest |
-| Fedora rawhide | `3.4.0` | ⚠️ outdated |
-| Nix unstable | `3.2.0` | ⚠️ outdated |
-| Void | `2.26.1` | ⚠️ outdated |
-| Alpine edge | `3.3.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `3.4.0` | ⚠️ outdated |
-
 ## 改进这些数据
 
 onefetch 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `onefetch` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -100,4 +84,4 @@ onefetch 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T05:28:00Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T06:43:36Z._
