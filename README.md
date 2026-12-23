@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `3.5.0` (2026-12-19)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-22
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 12,118 · **Forks**: 352 · **Open issues**: 361 · **Contributors**: 167
+- **Stars**: 12,121 · **Forks**: 351 · **Open issues**: 361 · **Contributors**: 168
 
 ## Totals (cumulative)
 
-- **Releases**: 64 · **Merged PRs**: 1211 · **Open PRs**: 29 · **Closed issues**: 323 · **Open issues**: 38 · **Commits**: 3137
+- **Releases**: 64 · **Merged PRs**: 1212 · **Open PRs**: 29 · **Closed issues**: 323 · **Open issues**: 38 · **Commits**: 3138
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 2 | 41 | 11 | 2 | 1 | 74 |
-| last60d | 2026-10-23 | 4 | 66 | 13 | 4 | 3 | 117 |
-| 90d | 2026-09-23 | 6 | 92 | 15 | 4 | 3 | 157 |
-| last180d | 2026-06-25 | 8 | 150 | 18 | 10 | 5 | 231 |
-| 360d | 2025-12-27 | 10 | 215 | 22 | 15 | 12 | 343 |
-| last720d | 2025-01-01 | 16 | 304 | 23 | 23 | 18 | 546 |
+| 30d | 2026-11-23 | 2 | 40 | 11 | 2 | 1 | 75 |
+| last60d | 2026-10-24 | 4 | 65 | 12 | 4 | 3 | 118 |
+| 90d | 2026-09-24 | 6 | 93 | 15 | 4 | 3 | 158 |
+| last180d | 2026-06-26 | 8 | 150 | 18 | 10 | 5 | 232 |
+| 360d | 2025-12-28 | 10 | 216 | 22 | 15 | 12 | 344 |
+| last720d | 2025-01-02 | 14 | 305 | 23 | 23 | 18 | 543 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for onefetch lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:43:35Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T05:58:02Z._
