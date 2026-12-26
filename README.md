@@ -14,13 +14,13 @@ x install onefetch
 
 ## Code insight
 
-Total: **10,695** lines of code across **89** files in the top 5 languages.
+Total: **10,581** lines of code across **90** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 6,272 | 64 | 761 | 75 |
+| Rust | 6,136 | 60 | 743 | 75 |
 | Yaml | 3,613 | 0 | 7 | 2 |
-| Sh | 228 | 6 | 50 | 10 |
+| Sh | 250 | 8 | 55 | 11 |
 | Svg | 206 | 0 | 0 | 1 |
 | Tera | 147 | 1 | 16 | 1 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `3.5.0` (2026-12-19)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-25
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 12,123 · **Forks**: 353 · **Open issues**: 361 · **Contributors**: 168
+- **Stars**: 12,126 · **Forks**: 353 · **Open issues**: 361 · **Contributors**: 169
 
 ## Totals (cumulative)
 
-- **Releases**: 64 · **Merged PRs**: 1212 · **Open PRs**: 30 · **Closed issues**: 323 · **Open issues**: 38 · **Commits**: 3138
+- **Releases**: 64 · **Merged PRs**: 1214 · **Open PRs**: 29 · **Closed issues**: 323 · **Open issues**: 38 · **Commits**: 3140
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 2 | 40 | 12 | 2 | 1 | 75 |
-| last60d | 2026-10-26 | 4 | 62 | 13 | 4 | 3 | 118 |
-| 90d | 2026-09-26 | 6 | 93 | 16 | 4 | 3 | 158 |
-| last180d | 2026-06-28 | 8 | 150 | 19 | 10 | 5 | 232 |
-| 360d | 2025-12-30 | 10 | 215 | 23 | 15 | 12 | 344 |
-| last720d | 2025-01-04 | 14 | 305 | 24 | 23 | 18 | 543 |
+| 30d | 2026-11-26 | 2 | 41 | 10 | 2 | 1 | 77 |
+| last60d | 2026-10-27 | 4 | 61 | 12 | 4 | 3 | 120 |
+| 90d | 2026-09-27 | 6 | 95 | 15 | 4 | 3 | 160 |
+| last180d | 2026-06-29 | 8 | 151 | 18 | 10 | 5 | 234 |
+| 360d | 2025-12-31 | 10 | 217 | 22 | 15 | 12 | 346 |
+| last720d | 2025-01-05 | 14 | 307 | 23 | 23 | 18 | 544 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for onefetch lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:53:11Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:48:47Z._
