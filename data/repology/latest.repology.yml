@@ -1,3 +1,223 @@
+- repo: alpine_3_18
+  subrepo: community
+  srcname: onefetch
+  binname: onefetch
+  visiblename: onefetch
+  version: 2.17.0
+  origversion: 2.17.0-r0
+  status: outdated
+  summary: Git repository summary on your terminal
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_18
+  subrepo: community
+  srcname: onefetch
+  binname: onefetch-bash-completion
+  visiblename: onefetch-bash-completion
+  version: 2.17.0
+  origversion: 2.17.0-r0
+  status: outdated
+  summary: Bash completions for onefetch
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_18
+  subrepo: community
+  srcname: onefetch
+  binname: onefetch-doc
+  visiblename: onefetch-doc
+  version: 2.17.0
+  origversion: 2.17.0-r0
+  status: outdated
+  summary: Git repository summary on your terminal (documentation)
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_18
+  subrepo: community
+  srcname: onefetch
+  binname: onefetch-fish-completion
+  visiblename: onefetch-fish-completion
+  version: 2.17.0
+  origversion: 2.17.0-r0
+  status: outdated
+  summary: Fish completions for onefetch
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_18
+  subrepo: community
+  srcname: onefetch
+  binname: onefetch-zsh-completion
+  visiblename: onefetch-zsh-completion
+  version: 2.17.0
+  origversion: 2.17.0-r0
+  status: outdated
+  summary: Zsh completions for onefetch
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_19
+  subrepo: community
+  srcname: onefetch
+  binname: onefetch
+  visiblename: onefetch
+  version: 2.19.0
+  origversion: 2.19.0-r0
+  status: outdated
+  summary: Git repository summary on your terminal
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_19
+  subrepo: community
+  srcname: onefetch
+  binname: onefetch-bash-completion
+  visiblename: onefetch-bash-completion
+  version: 2.19.0
+  origversion: 2.19.0-r0
+  status: outdated
+  summary: Bash completions for onefetch
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_19
+  subrepo: community
+  srcname: onefetch
+  binname: onefetch-doc
+  visiblename: onefetch-doc
+  version: 2.19.0
+  origversion: 2.19.0-r0
+  status: outdated
+  summary: Git repository summary on your terminal (documentation)
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: aur
+  srcname: onefetch-git
+  binname: onefetch-git
+  visiblename: onefetch-git
+  version: 2.12.0.r104.g40bdaef
+  origversion: 2.12.0.r104.g40bdaef-1
+  status: rolling
+  summary: Git repository summary on your terminal (git)
+  maintainers:
+    - orhun@aur
+  licenses:
+    - MIT
+- repo: alpine_3_19
+  subrepo: community
+  srcname: onefetch
+  binname: onefetch-fish-completion
+  visiblename: onefetch-fish-completion
+  version: 2.19.0
+  origversion: 2.19.0-r0
+  status: outdated
+  summary: Fish completions for onefetch
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_19
+  subrepo: community
+  srcname: onefetch
+  binname: onefetch-zsh-completion
+  visiblename: onefetch-zsh-completion
+  version: 2.19.0
+  origversion: 2.19.0-r0
+  status: outdated
+  summary: Zsh completions for onefetch
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_20
+  subrepo: community
+  srcname: onefetch
+  binname: onefetch
+  visiblename: onefetch
+  version: 2.21.0
+  origversion: 2.21.0-r0
+  status: outdated
+  summary: Git repository summary on your terminal
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_20
+  subrepo: community
+  srcname: onefetch
+  binname: onefetch-bash-completion
+  visiblename: onefetch-bash-completion
+  version: 2.21.0
+  origversion: 2.21.0-r0
+  status: outdated
+  summary: Bash completions for onefetch
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_20
+  subrepo: community
+  srcname: onefetch
+  binname: onefetch-doc
+  visiblename: onefetch-doc
+  version: 2.21.0
+  origversion: 2.21.0-r0
+  status: outdated
+  summary: Git repository summary on your terminal (documentation)
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_20
+  subrepo: community
+  srcname: onefetch
+  binname: onefetch-fish-completion
+  visiblename: onefetch-fish-completion
+  version: 2.21.0
+  origversion: 2.21.0-r0
+  status: outdated
+  summary: Fish completions for onefetch
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_20
+  subrepo: community
+  srcname: onefetch
+  binname: onefetch-zsh-completion
+  visiblename: onefetch-zsh-completion
+  version: 2.21.0
+  origversion: 2.21.0-r0
+  status: outdated
+  summary: Zsh completions for onefetch
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_21
+  subrepo: community
+  srcname: onefetch
+  binname: onefetch
+  visiblename: onefetch
+  version: 2.22.0
+  origversion: 2.22.0-r1
+  status: outdated
+  summary: Git repository summary on your terminal
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
 - repo: alpine_3_21
   subrepo: community
   srcname: onefetch
@@ -362,21 +582,6 @@
     - omni+alpine@hack.org
   licenses:
     - MIT
-- repo: kali_rolling
-  subrepo: main
-  srcname: rust-onefetch
-  binnames:
-    - librust-onefetch-dev
-    - onefetch
-  visiblename: rust-onefetch
-  version: 3.0.0
-  origversion: 3.0.0-1
-  status: outdated
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - moritz.bauer.06@gmx.de
-  categories:
-    - rust
 - repo: alpine_edge
   subrepo: community
   srcname: onefetch
@@ -439,22 +644,21 @@
   srcname: onefetch
   binname: onefetch
   visiblename: onefetch
-  version: 3.4.0
-  origversion: 3.4.0-1
+  version: 3.5.0
+  origversion: 3.5.0-1
   status: outdated
   summary: Git repository summary on your terminal
   licenses:
     - MIT
-- repo: aur
-  srcname: onefetch-git
-  binname: onefetch-git
-  visiblename: onefetch-git
-  version: 2.12.0.r104.g40bdaef
-  origversion: 2.12.0.r104.g40bdaef-1
-  status: rolling
-  summary: Git repository summary on your terminal (git)
-  maintainers:
-    - orhun@aur
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: onefetch
+  binname: onefetch
+  visiblename: onefetch
+  version: 3.5.0
+  origversion: 3.5.0-1
+  status: outdated
+  summary: Git repository summary on your terminal
   licenses:
     - MIT
 - repo: chimera
@@ -530,6 +734,13 @@
   origversion: null
   status: outdated
   summary: Onefetch is a command-line Git information tool written in Rust that displays project information and code statistics for a local Git repository directly on your terminal.
+- repo: crates_io
+  srcname: onefetch
+  visiblename: onefetch
+  version: 3.6.0
+  origversion: null
+  status: newest
+  summary: Command-line Git information tool
 - repo: debian_14
   subrepo: forky/main
   srcname: rust-onefetch
@@ -777,6 +988,17 @@
     - MIT
   categories:
     - Unspecified
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: onefetch
+  binname: onefetch
+  visiblename: onefetch
+  version: 3.5.0
+  origversion: 3.5.0-1
+  status: outdated
+  summary: Git repository summary on your terminal
+  licenses:
+    - MIT
 - repo: fedora_45
   subrepo: updates
   srcname: rust-onefetch
@@ -813,8 +1035,8 @@
   srcname: sysutils/onefetch
   binname: onefetch
   visiblename: sysutils/onefetch
-  version: 3.4.0
-  origversion: 3.4.0_1
+  version: 3.5.0
+  origversion: null
   status: outdated
   summary: Git repository summary on your terminal
   maintainers:
@@ -852,7 +1074,7 @@
 - repo: homebrew
   srcname: onefetch
   visiblename: onefetch
-  version: 3.5.0
+  version: 3.6.0
   origversion: null
   status: newest
   summary: Command-line Git information tool
@@ -863,6 +1085,21 @@
   origversion: null
   status: rolling
   summary: Command-line Git information tool
+- repo: kali_rolling
+  subrepo: main
+  srcname: rust-onefetch
+  binnames:
+    - librust-onefetch-dev
+    - onefetch
+  visiblename: rust-onefetch
+  version: 3.0.0
+  origversion: 3.0.0-1
+  status: outdated
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - moritz.bauer.06@gmx.de
+  categories:
+    - rust
 - repo: liguros_stable
   srcname: app-misc/onefetch
   visiblename: app-misc/onefetch
@@ -928,34 +1165,12 @@
   summary: Git repository summary on your terminal
   licenses:
     - MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: onefetch
-  binname: onefetch
-  visiblename: onefetch
-  version: 3.4.0
-  origversion: 3.4.0-1
-  status: outdated
-  summary: Git repository summary on your terminal
-  licenses:
-    - MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: onefetch
-  binname: onefetch
-  visiblename: onefetch
-  version: 3.4.0
-  origversion: 3.4.0-1
-  status: outdated
-  summary: Git repository summary on your terminal
-  licenses:
-    - MIT
 - repo: msys2_clang64
   srcname: mingw-w64-onefetch
   binname: mingw-w64-clang-x86_64-onefetch
   visiblename: mingw-w64-clang-x86_64-onefetch
-  version: 3.4.0
-  origversion: 3.4.0-1
+  version: 3.5.0
+  origversion: 3.5.0-1
   status: outdated
   summary: Git repository summary on your terminal (mingw-w64)
   licenses:
@@ -964,8 +1179,8 @@
   srcname: mingw-w64-onefetch
   binname: mingw-w64-clang-aarch64-onefetch
   visiblename: mingw-w64-clang-aarch64-onefetch
-  version: 3.4.0
-  origversion: 3.4.0-1
+  version: 3.5.0
+  origversion: 3.5.0-1
   status: outdated
   summary: Git repository summary on your terminal (mingw-w64)
   licenses:
@@ -974,8 +1189,8 @@
   srcname: mingw-w64-onefetch
   binname: mingw-w64-ucrt-x86_64-onefetch
   visiblename: mingw-w64-ucrt-x86_64-onefetch
-  version: 3.4.0
-  origversion: 3.4.0-1
+  version: 3.5.0
+  origversion: 3.5.0-1
   status: outdated
   summary: Git repository summary on your terminal (mingw-w64)
   licenses:
@@ -1077,24 +1292,24 @@
   categories:
     - System/X11/Terminals
 - repo: opensuse_leap_15_6
-  subrepo: main/oss
-  srcname: onefetch
-  visiblename: onefetch
-  version: 2.18.1~0
-  origversion: 2.18.1~0-bp156.1.11
-  status: legacy
-  summary: Git repository summary on your terminal
-  licenses:
-    - GPL-2.0-only AND MIT
-  categories:
-    - System/X11/Terminals
-- repo: opensuse_leap_15_6
   subrepo: updates/backports
   srcname: onefetch
   visiblename: onefetch
   version: 2.25.0
   origversion: 2.25.0-bp156.2.3.1
   status: outdated
+  summary: Git repository summary on your terminal
+  licenses:
+    - GPL-2.0-only AND MIT
+  categories:
+    - System/X11/Terminals
+- repo: opensuse_leap_15_6
+  subrepo: main/oss
+  srcname: onefetch
+  visiblename: onefetch
+  version: 2.18.1~0
+  origversion: 2.18.1~0-bp156.1.11
+  status: legacy
   summary: Git repository summary on your terminal
   licenses:
     - GPL-2.0-only AND MIT
@@ -1179,7 +1394,7 @@
   subrepo: extras
   binname: onefetch
   visiblename: onefetch
-  version: 3.5.0
+  version: 3.6.0
   origversion: null
   status: newest
   licenses:
@@ -1198,7 +1413,7 @@
   srcname: onefetch
   binname: onefetch
   visiblename: onefetch
-  version: 3.4.0
+  version: 3.5.0
   origversion: null
   status: outdated
   summary: A command-line Git information tool written in Rust
@@ -1212,7 +1427,7 @@
   srcname: onefetch
   binname: onefetch-dbginfo
   visiblename: onefetch-dbginfo
-  version: 3.4.0
+  version: 3.5.0
   origversion: null
   status: outdated
   summary: Debug symbols for onefetch
@@ -1226,7 +1441,7 @@
   srcname: onefetch
   binname: onefetch
   visiblename: onefetch
-  version: 3.5.0
+  version: 3.6.0
   origversion: null
   status: newest
   summary: A command-line Git information tool written in Rust
@@ -1364,6 +1579,19 @@
     - (0BSD OR MIT OR Apache-2.0) AND Apache-2.0 AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR MIT) AND ((Apache-2.0 OR MIT) AND BSD-3-Clause) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND (BSD-2-Clause OR Apache-2.0 OR MIT) AND BSD-3-Clause AND (CC0-1.0 OR MIT-0 OR Apache-2.0) AND MIT AND (MIT OR Apache-2.0) AND (MIT OR Apache-2.0 OR Zlib) AND (MIT OR Zlib OR Apache-2.0) AND MPL-2.0 AND (Unlicense OR MIT) AND Zlib AND (Zlib OR Apache-2.0 OR MIT)
   categories:
     - Unspecified
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: onefetch
+  binname: onefetch
+  visiblename: onefetch
+  version: 2.26.1
+  origversion: 2.26.1_1
+  status: outdated
+  summary: Git repository summary on your terminal
+  maintainers:
+    - voidisnull@duck.com
+  licenses:
+    - MIT
 - repo: terra_41
   srcname: rust-onefetch
   binname: onefetch-debuginfo
@@ -1448,32 +1676,6 @@
     - MIT
   categories:
     - Unspecified
-- repo: alpine_3_20
-  subrepo: community
-  srcname: onefetch
-  binname: onefetch
-  visiblename: onefetch
-  version: 2.21.0
-  origversion: 2.21.0-r0
-  status: outdated
-  summary: Git repository summary on your terminal
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_3_20
-  subrepo: community
-  srcname: onefetch
-  binname: onefetch-bash-completion
-  visiblename: onefetch-bash-completion
-  version: 2.21.0
-  origversion: 2.21.0-r0
-  status: outdated
-  summary: Bash completions for onefetch
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
 - repo: terra_rawhide
   srcname: rust-onefetch
   binname: onefetch
@@ -1486,195 +1688,6 @@
     - (0BSD OR MIT OR Apache-2.0) AND Apache-2.0 AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR MIT) AND ((Apache-2.0 OR MIT) AND BSD-3-Clause) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND (BSD-2-Clause OR Apache-2.0 OR MIT) AND BSD-3-Clause AND (CC0-1.0 OR MIT-0 OR Apache-2.0) AND MIT AND (MIT OR Apache-2.0) AND (MIT OR Apache-2.0 OR Zlib) AND (MIT OR Zlib OR Apache-2.0) AND MPL-2.0 AND (Unlicense OR MIT) AND Zlib AND (Zlib OR Apache-2.0 OR MIT)
   categories:
     - Unspecified
-- repo: alpine_3_18
-  subrepo: community
-  srcname: onefetch
-  binname: onefetch
-  visiblename: onefetch
-  version: 2.17.0
-  origversion: 2.17.0-r0
-  status: outdated
-  summary: Git repository summary on your terminal
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_3_18
-  subrepo: community
-  srcname: onefetch
-  binname: onefetch-bash-completion
-  visiblename: onefetch-bash-completion
-  version: 2.17.0
-  origversion: 2.17.0-r0
-  status: outdated
-  summary: Bash completions for onefetch
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_3_18
-  subrepo: community
-  srcname: onefetch
-  binname: onefetch-doc
-  visiblename: onefetch-doc
-  version: 2.17.0
-  origversion: 2.17.0-r0
-  status: outdated
-  summary: Git repository summary on your terminal (documentation)
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_3_18
-  subrepo: community
-  srcname: onefetch
-  binname: onefetch-fish-completion
-  visiblename: onefetch-fish-completion
-  version: 2.17.0
-  origversion: 2.17.0-r0
-  status: outdated
-  summary: Fish completions for onefetch
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: crates_io
-  srcname: onefetch
-  visiblename: onefetch
-  version: 3.5.0
-  origversion: null
-  status: newest
-  summary: Command-line Git information tool
-- repo: alpine_3_18
-  subrepo: community
-  srcname: onefetch
-  binname: onefetch-zsh-completion
-  visiblename: onefetch-zsh-completion
-  version: 2.17.0
-  origversion: 2.17.0-r0
-  status: outdated
-  summary: Zsh completions for onefetch
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_3_19
-  subrepo: community
-  srcname: onefetch
-  binname: onefetch
-  visiblename: onefetch
-  version: 2.19.0
-  origversion: 2.19.0-r0
-  status: outdated
-  summary: Git repository summary on your terminal
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_3_19
-  subrepo: community
-  srcname: onefetch
-  binname: onefetch-bash-completion
-  visiblename: onefetch-bash-completion
-  version: 2.19.0
-  origversion: 2.19.0-r0
-  status: outdated
-  summary: Bash completions for onefetch
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_3_19
-  subrepo: community
-  srcname: onefetch
-  binname: onefetch-doc
-  visiblename: onefetch-doc
-  version: 2.19.0
-  origversion: 2.19.0-r0
-  status: outdated
-  summary: Git repository summary on your terminal (documentation)
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_3_19
-  subrepo: community
-  srcname: onefetch
-  binname: onefetch-fish-completion
-  visiblename: onefetch-fish-completion
-  version: 2.19.0
-  origversion: 2.19.0-r0
-  status: outdated
-  summary: Fish completions for onefetch
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_3_19
-  subrepo: community
-  srcname: onefetch
-  binname: onefetch-zsh-completion
-  visiblename: onefetch-zsh-completion
-  version: 2.19.0
-  origversion: 2.19.0-r0
-  status: outdated
-  summary: Zsh completions for onefetch
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_3_20
-  subrepo: community
-  srcname: onefetch
-  binname: onefetch-doc
-  visiblename: onefetch-doc
-  version: 2.21.0
-  origversion: 2.21.0-r0
-  status: outdated
-  summary: Git repository summary on your terminal (documentation)
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_3_20
-  subrepo: community
-  srcname: onefetch
-  binname: onefetch-fish-completion
-  visiblename: onefetch-fish-completion
-  version: 2.21.0
-  origversion: 2.21.0-r0
-  status: outdated
-  summary: Fish completions for onefetch
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_3_20
-  subrepo: community
-  srcname: onefetch
-  binname: onefetch-zsh-completion
-  visiblename: onefetch-zsh-completion
-  version: 2.21.0
-  origversion: 2.21.0-r0
-  status: outdated
-  summary: Zsh completions for onefetch
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_3_21
-  subrepo: community
-  srcname: onefetch
-  binname: onefetch
-  visiblename: onefetch
-  version: 2.22.0
-  origversion: 2.22.0-r1
-  status: outdated
-  summary: Git repository summary on your terminal
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
 - repo: terra_rawhide
   srcname: rust-onefetch
   binname: onefetch
@@ -1726,25 +1739,15 @@
     - moritz.bauer.06@gmx.de
   categories:
     - universe/rust
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: onefetch
-  binname: onefetch
-  visiblename: onefetch
-  version: 2.26.1
-  origversion: 2.26.1_1
-  status: outdated
-  summary: Git repository summary on your terminal
+- repo: vaur
+  srcname: onefetch-git
+  binname: onefetch-git
+  visiblename: onefetch-git
+  version: 2.12.0.r104.g40bdaef
+  origversion: 2.12.0.r104.g40bdaef-1
+  status: rolling
+  summary: Git repository summary on your terminal (git)
   maintainers:
-    - voidisnull@duck.com
+    - orhun@aur
   licenses:
     - MIT
-- repo: wikidata
-  srcname: Q107028409
-  visiblename: onefetch
-  version: 3.3.0
-  origversion: null
-  status: outdated
-  summary: command-line Git information tool
-  licenses:
-    - MIT License
