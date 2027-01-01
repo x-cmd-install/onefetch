@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 6118026,
       "digest": "sha256:40b7d7baabe35ee21a4fb9d7d9bf42715d3d819a31ed60c652ae5aad91c82d30",
-      "download_count": 482,
+      "download_count": 556,
       "created_at": "2026-12-26T19:15:42Z",
       "updated_at": "2026-12-26T19:15:43Z",
       "browser_download_url": "https://github.com/o2sh/onefetch/releases/download/3.6.0/onefetch-linux.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 5626023,
       "digest": "sha256:37e3a60e97b79270949c60bf6946425ca1ddae3d74513a028e25a34f72ba23bf",
-      "download_count": 135,
+      "download_count": 139,
       "created_at": "2026-12-26T19:16:34Z",
       "updated_at": "2026-12-26T19:16:35Z",
       "browser_download_url": "https://github.com/o2sh/onefetch/releases/download/3.6.0/onefetch-mac.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 6759704,
       "digest": "sha256:c748ca9df5295b3217712acddb09cb4471de43d274672c8c86ef7499bd8d4afb",
-      "download_count": 296,
+      "download_count": 330,
       "created_at": "2026-12-26T19:17:00Z",
       "updated_at": "2026-12-26T19:17:00Z",
       "browser_download_url": "https://github.com/o2sh/onefetch/releases/download/3.6.0/onefetch-setup.exe"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 6155223,
       "digest": "sha256:7e5fc61893c2376f07ead9e69270162302cb60829d06985f93e148641c357e58",
-      "download_count": 524,
+      "download_count": 616,
       "created_at": "2026-12-26T19:17:00Z",
       "updated_at": "2026-12-26T19:17:01Z",
       "browser_download_url": "https://github.com/o2sh/onefetch/releases/download/3.6.0/onefetch-win.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 4812336,
       "digest": "sha256:3a976dae742c2ce5d10dee275b9e6861b2948affb26da0ae72cfb145f3e3b58c",
-      "download_count": 101,
+      "download_count": 111,
       "created_at": "2026-12-26T19:15:42Z",
       "updated_at": "2026-12-26T19:15:43Z",
       "browser_download_url": "https://github.com/o2sh/onefetch/releases/download/3.6.0/onefetch_amd64.deb"
