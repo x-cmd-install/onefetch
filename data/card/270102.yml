@@ -1,0 +1,256 @@
+about:
+  description: "Command-line Git information tool"
+  license: MIT
+  homepage: https://onefetch.dev
+  head: 4ee71e9
+  archived: false
+  latestVersion: "3.6.0"
+  latestRelease: "3.6.0"
+  latestPrerelease: ""
+  collectedAt: 2027-01-02T05:59:05Z
+timeline:
+  created: 2018-09-14
+  lastCommit: 2027-01-01
+  lastVersion: 2026-12-26
+  lastRelease: 2026-12-26
+  lastPrerelease: 
+popularity:
+  star: 12133
+  watcher: 35
+  fork: 358
+  release: 65
+  contributor: 170
+  pullRequest: 1626
+  issue: 361
+language:
+  Rust: 221642
+  Makefile: 783
+totalBytes: 222425
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 3
+    mergedPR: 50
+    openPR: 15
+    closedIssue: 2
+    openIssue: 1
+    commit: 98
+  last60d:
+    since: 2026-11-03
+    release: 4
+    mergedPR: 72
+    openPR: 16
+    closedIssue: 4
+    openIssue: 3
+    commit: 134
+  last90d:
+    since: 2026-10-04
+    release: 7
+    mergedPR: 100
+    openPR: 19
+    closedIssue: 4
+    openIssue: 3
+    commit: 172
+  last180d:
+    since: 2026-07-06
+    release: 9
+    mergedPR: 163
+    openPR: 23
+    closedIssue: 10
+    openIssue: 5
+    commit: 257
+  last360d:
+    since: 2026-01-07
+    release: 11
+    mergedPR: 227
+    openPR: 27
+    closedIssue: 15
+    openIssue: 12
+    commit: 369
+  last720d:
+    since: 2025-01-12
+    release: 15
+    mergedPR: 319
+    openPR: 28
+    closedIssue: 23
+    openIssue: 17
+    commit: 568
+total:
+  release: 65
+  mergedPR: 1227
+  openPR: 34
+  closedIssue: 323
+  openIssue: 38
+  commit: 3165
+---
+path: /home/runner/.x-repo/github.com/o2sh/onefetch
+collectedAt: 2027-01-02T05:59:07Z
+loc:
+  Rust:
+    code: 6186
+    comments: 59
+    blanks: 745
+    files: 75
+  Yaml:
+    code: 3613
+    comments: 0
+    blanks: 7
+    files: 2
+  Sh:
+    code: 267
+    comments: 8
+    blanks: 59
+    files: 12
+  Svg:
+    code: 206
+    comments: 0
+    blanks: 0
+    files: 1
+  Tera:
+    code: 147
+    comments: 1
+    blanks: 16
+    files: 1
+  Toml:
+    code: 128
+    comments: 0
+    blanks: 14
+    files: 3
+  Json:
+    code: 84
+    comments: 0
+    blanks: 0
+    files: 3
+  Makefile:
+    code: 23
+    comments: 0
+    blanks: 8
+    files: 1
+  Markdown:
+    code: 0
+    comments: 1016
+    blanks: 473
+    files: 15
+total:
+  code: 10737
+  comments: 1236
+  blanks: 1338
+  files: 113
+---
+date: "2026-12-28"
+repo:
+  name: github.com/o2sh/onefetch
+  commit: f717d6c0e88ff40cf7f5e691298aa48a69306bab
+scorecard:
+  version: v5.7.0
+  commit: d7552fb3cdc05e9f6426177d3328887304fce554
+score: 4.2
+checks:
+  - name: Code-Review
+    score: 2
+    reason: Found 6/24 approved changesets -- score normalized to 2
+    details: null
+  - name: Maintained
+    score: 10
+    reason: 30 commit(s) and 6 issue activity found in the last 90 days -- score normalized to 10
+    details: null
+  - name: Dangerous-Workflow
+    score: 10
+    reason: no dangerous workflow patterns detected
+    details: null
+  - name: Binary-Artifacts
+    score: 10
+    reason: no binaries found in the repo
+    details: null
+  - name: Token-Permissions
+    score: 0
+    reason: detected GitHub workflow tokens with excessive permissions
+    details:
+      - 'Warn: no topLevel permission defined: .github/workflows/cd.yml:1'
+      - 'Warn: no topLevel permission defined: .github/workflows/ci.yml:1'
+      - 'Warn: no topLevel permission defined: .github/workflows/site-ci.yml:1'
+      - 'Warn: topLevel ''contents'' permission set to ''write'': .github/workflows/wiki.yml:14'
+      - 'Info: no jobLevel write permissions found'
+  - name: CII-Best-Practices
+    score: 0
+    reason: no effort to earn an OpenSSF best practices badge detected
+    details: null
+  - name: Security-Policy
+    score: 0
+    reason: security policy file not detected
+    details:
+      - 'Warn: no security policy file detected'
+      - 'Warn: no security file to analyze'
+      - 'Warn: no security file to analyze'
+      - 'Warn: no security file to analyze'
+  - name: License
+    score: 10
+    reason: license file detected
+    details:
+      - 'Info: project has a license file: LICENSE.md:0'
+      - 'Info: FSF or OSI recognized license: MIT License: LICENSE.md:0'
+  - name: Fuzzing
+    score: 0
+    reason: project is not fuzzed
+    details:
+      - 'Warn: no fuzzer integrations found'
+  - name: Packaging
+    score: 10
+    reason: packaging workflow detected
+    details:
+      - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/cd.yml:63'
+  - name: Branch-Protection
+    score: 1
+    reason: branch protection is not maximal on development and all release branches
+    details:
+      - 'Warn: ''allow deletion'' enabled on branch ''main'''
+      - 'Info: ''force pushes'' disabled on branch ''main'''
+      - 'Warn: ''branch protection settings apply to administrators'' is disabled on branch ''main'''
+      - 'Warn: ''stale review dismissal'' is disabled on branch ''main'''
+      - 'Warn: required approving review count is 1 on branch ''main'''
+      - 'Warn: codeowners review is not required on branch ''main'''
+      - 'Warn: ''last push approval'' is disabled on branch ''main'''
+      - 'Warn: ''up-to-date branches'' is disabled on branch ''main'''
+      - 'Info: status check found to merge onto on branch ''main'''
+      - 'Info: PRs are required in order to make changes on branch ''main'''
+  - name: Signed-Releases
+    score: 0
+    reason: Project has not signed or included provenance with any releases.
+    details:
+      - 'Warn: release artifact 3.6.0 not signed: https://api.github.com/repos/o2sh/onefetch/releases/498764196'
+      - 'Warn: release artifact 3.5.0 not signed: https://api.github.com/repos/o2sh/onefetch/releases/489539945'
+      - 'Warn: release artifact 3.4.0 not signed: https://api.github.com/repos/o2sh/onefetch/releases/479794547'
+      - 'Warn: release artifact 3.3.0 not signed: https://api.github.com/repos/o2sh/onefetch/releases/453948644'
+      - 'Warn: release artifact 3.2.0 not signed: https://api.github.com/repos/o2sh/onefetch/releases/429938420'
+      - 'Warn: release artifact 3.6.0 is not immutable: https://api.github.com/repos/o2sh/onefetch/releases/498764196'
+      - 'Warn: release artifact 3.5.0 is not immutable: https://api.github.com/repos/o2sh/onefetch/releases/489539945'
+      - 'Warn: release artifact 3.4.0 is not immutable: https://api.github.com/repos/o2sh/onefetch/releases/479794547'
+      - 'Warn: release artifact 3.3.0 is not immutable: https://api.github.com/repos/o2sh/onefetch/releases/453948644'
+      - 'Warn: release artifact 3.2.0 is not immutable: https://api.github.com/repos/o2sh/onefetch/releases/429938420'
+      - 'Warn: release artifact 3.6.0 does not have provenance: https://api.github.com/repos/o2sh/onefetch/releases/498764196'
+      - 'Warn: release artifact 3.5.0 does not have provenance: https://api.github.com/repos/o2sh/onefetch/releases/489539945'
+      - 'Warn: release artifact 3.4.0 does not have provenance: https://api.github.com/repos/o2sh/onefetch/releases/479794547'
+      - 'Warn: release artifact 3.3.0 does not have provenance: https://api.github.com/repos/o2sh/onefetch/releases/453948644'
+      - 'Warn: release artifact 3.2.0 does not have provenance: https://api.github.com/repos/o2sh/onefetch/releases/429938420'
+  - name: Pinned-Dependencies
+    score: 2
+    reason: dependency not pinned by hash detected -- score normalized to 2
+    details:
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/cd.yml:18: update your workflow using https://app.stepsecurity.io/secureworkflow/o2sh/onefetch/cd.yml/main?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/cd.yml:44: update your workflow using https://app.stepsecurity.io/secureworkflow/o2sh/onefetch/cd.yml/main?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/cd.yml:55: update your workflow using https://app.stepsecurity.io/secureworkflow/o2sh/onefetch/cd.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/cd.yml:69: update your workflow using https://app.stepsecurity.io/secureworkflow/o2sh/onefetch/cd.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:27: update your workflow using https://app.stepsecurity.io/secureworkflow/o2sh/onefetch/ci.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/site-ci.yml:24: update your workflow using https://app.stepsecurity.io/secureworkflow/o2sh/onefetch/site-ci.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/site-ci.yml:27: update your workflow using https://app.stepsecurity.io/secureworkflow/o2sh/onefetch/site-ci.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/wiki.yml:19: update your workflow using https://app.stepsecurity.io/secureworkflow/o2sh/onefetch/wiki.yml/main?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/wiki.yml:20: update your workflow using https://app.stepsecurity.io/secureworkflow/o2sh/onefetch/wiki.yml/main?enable=pin'
+      - 'Info:   0 out of   6 GitHub-owned GitHubAction dependencies pinned'
+      - 'Info:   0 out of   3 third-party GitHubAction dependencies pinned'
+      - 'Info:   1 out of   1 npmCommand dependencies pinned'
+  - name: SAST
+    score: 0
+    reason: SAST tool is not run on all commits -- score normalized to 0
+    details:
+      - 'Warn: 0 commits out of 17 are checked with a SAST tool'
+---
